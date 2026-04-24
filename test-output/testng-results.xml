@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="8" passed="8" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-24T11:27:39 IST" name="Suite" finished-at="2026-04-24T11:28:26 IST" duration-ms="46876">
+    <groups>
+    </groups>
+    <test started-at="2026-04-24T11:27:39 IST" name="Test" finished-at="2026-04-24T11:28:26 IST" duration-ms="46876">
+      <class name="com.srm.tests.BasketTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.srm.tests.BasketTest@16612a51]" started-at="2026-04-24T11:28:07 IST" name="setup" finished-at="2026-04-24T11:28:10 IST" duration-ms="2544" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testBasketFlow()[pri:0, instance:com.srm.tests.BasketTest@16612a51]" started-at="2026-04-24T11:28:10 IST" name="testBasketFlow" finished-at="2026-04-24T11:28:14 IST" duration-ms="4012" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBasketFlow -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.srm.tests.BasketTest@16612a51]" started-at="2026-04-24T11:28:14 IST" name="teardown" finished-at="2026-04-24T11:28:14 IST" duration-ms="144" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.srm.tests.BasketTest -->
+      <class name="com.srm.tests.NavigationTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.srm.tests.NavigationTest@2c78324b]" started-at="2026-04-24T11:28:21 IST" name="setup" finished-at="2026-04-24T11:28:24 IST" duration-ms="3540" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testNavigationModule()[pri:0, instance:com.srm.tests.NavigationTest@2c78324b]" started-at="2026-04-24T11:28:24 IST" name="testNavigationModule" finished-at="2026-04-24T11:28:26 IST" duration-ms="1124" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNavigationModule -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.srm.tests.NavigationTest@2c78324b]" started-at="2026-04-24T11:28:26 IST" name="teardown" finished-at="2026-04-24T11:28:26 IST" duration-ms="173" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.srm.tests.NavigationTest -->
+      <class name="com.srm.tests.AccountTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.srm.tests.AccountTest@78fa769e]" started-at="2026-04-24T11:28:01 IST" name="setup" finished-at="2026-04-24T11:28:05 IST" duration-ms="3721" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testAccountAndOrderHistory()[pri:0, instance:com.srm.tests.AccountTest@78fa769e]" started-at="2026-04-24T11:28:05 IST" name="testAccountAndOrderHistory" finished-at="2026-04-24T11:28:07 IST" duration-ms="2579" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAccountAndOrderHistory -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.srm.tests.AccountTest@78fa769e]" started-at="2026-04-24T11:28:07 IST" name="teardown" finished-at="2026-04-24T11:28:07 IST" duration-ms="136" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.srm.tests.AccountTest -->
+      <class name="com.srm.tests.LoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.srm.tests.LoginTest@2fb0623e]" started-at="2026-04-24T11:27:39 IST" name="setup" finished-at="2026-04-24T11:27:41 IST" duration-ms="1946" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.srm.tests.LoginTest@2fb0623e]" started-at="2026-04-24T11:27:41 IST" name="testLogin" data-provider="loginData" finished-at="2026-04-24T11:27:45 IST" duration-ms="3976" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[oneorder@sweetshop.local]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[qwerty]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[valid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogin -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.srm.tests.LoginTest@2fb0623e]" started-at="2026-04-24T11:27:45 IST" name="teardown" finished-at="2026-04-24T11:27:45 IST" duration-ms="202" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.srm.tests.LoginTest@2fb0623e]" started-at="2026-04-24T11:27:45 IST" name="setup" finished-at="2026-04-24T11:27:48 IST" duration-ms="3283" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.srm.tests.LoginTest@2fb0623e]" started-at="2026-04-24T11:27:48 IST" name="testLogin" data-provider="loginData" finished-at="2026-04-24T11:27:51 IST" duration-ms="2519" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[twoorders@sweetshop.local]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[qwerty]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[valid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogin -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.srm.tests.LoginTest@2fb0623e]" started-at="2026-04-24T11:27:51 IST" name="teardown" finished-at="2026-04-24T11:27:51 IST" duration-ms="163" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.srm.tests.LoginTest@2fb0623e]" started-at="2026-04-24T11:27:51 IST" name="setup" finished-at="2026-04-24T11:27:54 IST" duration-ms="2634" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.srm.tests.LoginTest@2fb0623e]" started-at="2026-04-24T11:27:54 IST" name="testLogin" data-provider="loginData" finished-at="2026-04-24T11:27:55 IST" duration-ms="1370" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[fiveorders@sweetshop.local]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[qwerty]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[valid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogin -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.srm.tests.LoginTest@2fb0623e]" started-at="2026-04-24T11:27:55 IST" name="teardown" finished-at="2026-04-24T11:27:55 IST" duration-ms="140" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.srm.tests.LoginTest@2fb0623e]" started-at="2026-04-24T11:27:55 IST" name="setup" finished-at="2026-04-24T11:27:59 IST" duration-ms="4175" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.srm.tests.LoginTest@2fb0623e]" started-at="2026-04-24T11:27:59 IST" name="testLogin" data-provider="loginData" finished-at="2026-04-24T11:28:01 IST" duration-ms="1515" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[wrongemail@example.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[testing]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogin -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.srm.tests.LoginTest@2fb0623e]" started-at="2026-04-24T11:28:01 IST" name="teardown" finished-at="2026-04-24T11:28:01 IST" duration-ms="197" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.srm.tests.LoginTest -->
+      <class name="com.srm.tests.ProductTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.srm.tests.ProductTest@54e041a4]" started-at="2026-04-24T11:28:14 IST" name="setup" finished-at="2026-04-24T11:28:18 IST" duration-ms="3478" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testProductModule()[pri:0, instance:com.srm.tests.ProductTest@54e041a4]" started-at="2026-04-24T11:28:18 IST" name="testProductModule" finished-at="2026-04-24T11:28:21 IST" duration-ms="3031" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testProductModule -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.srm.tests.ProductTest@54e041a4]" started-at="2026-04-24T11:28:21 IST" name="teardown" finished-at="2026-04-24T11:28:21 IST" duration-ms="175" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.srm.tests.ProductTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
